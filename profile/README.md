@@ -7,11 +7,9 @@
 **The full Leonida experience on PC: native mouse and keyboard, unlocked frame rate, ultrawide support and mods. No Rockstar launcher, no online.**
 
 ![Status](https://img.shields.io/badge/status-beta-f2a900?style=flat-square)
-![Version](https://img.shields.io/badge/version-0.9.0-beta-1c1c1c?style=flat-square)
 ![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-1c1c1c?style=flat-square)
 ![GPU](https://img.shields.io/badge/GPU-DX12%20%C2%B7%20Vulkan-4a8c5a?style=flat-square)
 ![Licence](https://img.shields.io/badge/licence-MIT-d9c47a?style=flat-square)
-![Downloads](https://img.shields.io/github/downloads/gta-vi-pc-port/LeonidaPC/total?style=flat-square)
 
 <p align="center">
   <img width="739" height="415" alt="image" src="https://github.com/user-attachments/assets/1f1986bb-5041-4c7b-bca1-2bbbb365a349" />
