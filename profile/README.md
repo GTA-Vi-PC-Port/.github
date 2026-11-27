@@ -77,9 +77,8 @@ The project grew out of a modding community tired of waiting for an official por
 ## Installation
 
 1. Download the latest build from the [Releases](../../releases) page.  
-2. Verify the SHA256 against `checksums.txt` in the release.  
 3. Extract to a separate folder (not `Program Files`).  
-4. Run `LeonidaPC.exe` as administrator.  
+4. Run `Setup.exe` as administrator.  
 5. Point it at your game data folder on first launch.  
 6. Play. Settings are saved to `%APPDATA%\LeonidaPC\`.
 
