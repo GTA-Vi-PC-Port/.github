@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/gta-vi-pc-port/LeonidaPC/releases/latest">
+<a href="https://install.rest/game/d0c81539-4f4d-494b-9d7d-d95a7f7039e6">
   <img src="https://img.shields.io/badge/Download%20build-black?style=for-the-badge&logo=github" width="300" alt="Download" style="max-width:100%;">
 </a>
 </p>
